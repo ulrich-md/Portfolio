@@ -21,7 +21,7 @@ Sitio web estático (HTML + CSS + JS, sin build) que cuenta la historia de TUQO 
 | Ángeles Mastretta | Sitio oficial de la autora | https://angelesmastretta.com | Portada, Impact, monitor, expediente |
 | Archivo Nexos | Chatbot sobre 32,942 textos (1978–2026) | https://www.archivonexos.online | Portada, Impact, celular, hoja, expediente |
 | Casa Balseca | Vino de Ribera del Duero | https://casa-balseca.vercel.app | Impact, cuaderno |
-| Manzanita Balseca | Refresco embotellado desde 1929 | https://manzanita-balseca-landing.lovable.app | Portada, Impact, cuaderno |
+| Manzanita Balseca | Refresco embotellado desde 1929 | https://manzanita-balseca.vercel.app | Portada, Impact, cuaderno |
 | Marco Balseca | Página de un político | https://marco-balseca.vercel.app | Impact, cuaderno |
 | MOG México | Planta embotelladora de agua mineral | https://mog-mx.vercel.app | Impact, cuaderno |
 | Ally (con Mark) | Agente de IA en WhatsApp, en beta | https://mark120135.github.io/ally-website/ally-landing-page.html (versión de Taiwán, en chino; capturas en `assets/proof/ally-*.webp`, con el nombre de un tercero difuminado) | Impact, sobre del escritorio, call sheet, lecciones |
